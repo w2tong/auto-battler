@@ -1,54 +1,54 @@
-# React + TypeScript + Vite
+# Auto Battler
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A browser-based character builder and auto-battler built with React, TypeScript, and Vite.
 
-Currently, two official plugins are available:
+**Live app:** https://w2tong.github.io/auto-battler/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## Expanding the ESLint configuration
+- Create and manage up to 10 characters across Fighter, Ranger, Rogue, Wizard, and Priest classes
+- Customize character attributes, abilities, pets, and equipment
+- Equip and organize inventory items with drag-and-drop controls
+- Battle randomly generated encounters at levels 1–20
+- Earn experience and loot after victories
+- Save progress automatically in browser local storage
+- Import or export individual characters and complete account data
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Getting Started
 
-```js
-export default tseslint.config({
-  extends: [
-    // Remove ...tseslint.configs.recommended and replace with this
-    ...tseslint.configs.recommendedTypeChecked,
-    // Alternatively, use this for stricter rules
-    ...tseslint.configs.strictTypeChecked,
-    // Optionally, add this for stylistic rules
-    ...tseslint.configs.stylisticTypeChecked,
-  ],
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
+### Prerequisites
+
+- Node.js 22 or later
+- npm
+
+### Installation
+
+```bash
+npm install
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+### Development
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default tseslint.config({
-  plugins: {
-    // Add the react-x and react-dom plugins
-    'react-x': reactX,
-    'react-dom': reactDom,
-  },
-  rules: {
-    // other rules...
-    // Enable its recommended typescript rules
-    ...reactX.configs['recommended-typescript'].rules,
-    ...reactDom.configs.recommended.rules,
-  },
-})
+```bash
+npm run dev
 ```
+
+Vite will print the local development URL in the terminal.
+
+### Build
+
+```bash
+npm run build
+```
+
+The production build is written to `dist/`.
+
+### Preview
+
+```bash
+npm run preview
+```
+
+## Deployment
+
+The main branch is automatically built and deployed to GitHub Pages by `.github/workflows/deploy.yml`.
